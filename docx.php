@@ -1,7 +1,7 @@
 <?php
 
     \aw2_library::add_service('docx.parse_template','Parse the docx template',['namespace'=>__NAMESPACE__]);
-    function parse_template($atts,$content=null,$shortcode){
+    function parse_template($atts,$content=null,$shortcode=null){
         if(\aw2_library::pre_actions('all',$atts,$content)==false)return;
         
         extract(\aw2_library::shortcode_atts( array(
